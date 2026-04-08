@@ -12,7 +12,7 @@
 
 | **场景** | **数据集** | **路径** | **数量** | **备注** |
 | :--- | --- | --- | --- | --- |
-| 场景1<br/>audio-driven<br/> | HDTF | a6000: /data3/xuwb/HDTF/raw_clip/RD/ | 数据集总共364，全部使用 | 1.  已切分为10s片段，切分前完整视频路径为：/data3/xuwb/HDTF/raw/<br/>2. 视频描述与mp4文件在相同目录下<br/>3. 基本都是高清上半身 |
+| 场景1<br/>audio-driven<br/> | HDTF | a6000: /data3/xuwb/HDTF/raw_clip/ | 数据集总共364，全部使用 | 1.  已切分为10s片段，切分前完整视频路径为：/data3/xuwb/HDTF/raw/<br/>2. 视频描述与mp4文件在相同目录下<br/>3. 基本都是高清上半身 |
 | | FFIW | a6000:<br/>/data3/xuwb/FFIW/source/ | 1. 数据集总共为8250<br/>2. 已采样737，采样路径：/data3/xuwb/HumanForge/data_path/FFIW_sample_737.txt | 1. 有些样本包含多人、或者非正脸，可能需要进一步样本筛选<br/>2. 也可以考虑只作为音频提取源<br/>3. 未进行时序切分，因为原始的视频一般都不超过10s<br/>4. 视频描述与mp4文件在相同目录下 |
 | | FF++ | a6000:<br/>/data3/xuwb/FF++/raw_clip_736/ | 1. 数据集总共977<br/>2. 已采样736，路径/data3/xuwb/HumanForge/data_path/FFpp_sample_736.txt<br/> | 1. **<font style="color:#DF2A3F;">无audio，只有video</font>**<br/>2. 已切分为10s的片段，切分前完整视频路径：/data3/xuwb/FF++/raw/downloaded_videos/<br/>3. 可以考虑使用FFIW的音频，使用FF++的视频帧<br/>4. 视频描述与mp4文件在相同目录下<br/>5. 基本都是上半身 |
 | 场景二<br/>HO/HH Interaction | DFD | a6000:<br/>/data3/xuwb/DFD/original_clip/ | 数据集总共363，全部使用 | 1. 相应修改video caption, 生成伪造的虚假视频<br/>2. 已切分为10s片段，切分前完整视频路径：/data3/xuwb/DFD/original_sequences/c23/videos/ |
@@ -59,12 +59,14 @@
 
 ## 数据生成过程中要统一的规范
 1. <font style="color:#DF2A3F;">优先生成1280*720p的视频</font>，原始视频的分辨率大小不一，有些需要进行缩放。
-2. 保留提示词细节(<font style="color:#DF2A3F;">json文件</font>)
-3. AIGC视频的命名规范，例如原始视频为HDTF/videoName.mp4，使用的生成模型为Wan、mimicmotion
+2. 每个场景选择的原始样本数，不少于1000个
+3. 保留提示词细节(<font style="color:#DF2A3F;">json文件</font>)
+4. AIGC视频的命名规范，例如原始视频为HDTF/videoName.mp4，使用的生成模型为Wan、mimicmotion
     1. Wan生成的视频，保存路径最后几级目录为HDTF/Wan/videoName.mp4
     2. mimicmotion生成的视频，保存路径最后几级目录为HDTF/mimicmotion/videoName.mp4
-4. 如果生成过程中参考了另一个视频的姿态（场景三）、音频（场景一），要记录映射关系(<font style="color:#DF2A3F;">json文件</font>)。
-5. json文件，每一个生成模型生成的数据集，使用一个json文件记录细节。Wan模型的json文件格式如下
+5. 如果生成过程中参考了另一个视频的姿态（场景三）、音频（场景一），要记录映射关系(<font style="color:#DF2A3F;">json文件</font>)。
+6. json文件，每一个生成模型生成的数据集，使用一个json文件记录细节。如果某些字段不存在，保留key，对应的value为空字符串。Wan模型的json文件格式如下
+7. json文件命名，与对应的视频名保持一致、并放到同一目录下。例如Wan生成视频为HDTF/Wan/videoName.mp4，则对应的json文件为HDTF/Wan/videoName.json
 
 ```json
 {
