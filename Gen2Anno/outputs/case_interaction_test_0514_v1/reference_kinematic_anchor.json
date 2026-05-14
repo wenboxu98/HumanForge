@@ -1,0 +1,22 @@
+{
+  "timestamp": "0.0",
+  "spatial_description": "White air conditioner remote not present in source image",
+  "claim": "Remote is absent in source image",
+  "evidence_source": "driving_asset",
+  "expert_name": "kinematic_anchor",
+  "status": "completed",
+  "source_preservation_state": "",
+  "generation_intent_state": "",
+  "transition_expectation": "",
+  "expected_state": "Remote is absent in source image",
+  "observations": [
+    {
+      "timestamp": "0.0",
+      "spatial_description": "White air conditioner remote not present in source image",
+      "claim": "Remote is absent in source image",
+      "evidence_source": "driving_asset"
+    }
+  ],
+  "negative_constraints": [],
+  "confidence": 0.0
+}

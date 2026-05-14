@@ -1,0 +1,26 @@
+{
+  "video_id": "fake_video",
+  "scenario_category": "interaction",
+  "metadata": {
+    "source_video": "/data2/xuwb/OmniWeaving/comfyui/ComfyUI/input/SHHQ/image_000022.jpg",
+    "forged_video": "/data2/xuwb/HumanForge/Gen2Anno/case/fake_video.mp4",
+    "driving_files": [
+      "/data2/xuwb/OmniWeaving/comfyui/ComfyUI/input/SHHQ/image_000022.jpg",
+      "/data2/xuwb/OmniWeaving/comfyui/ComfyUI/input/object_image_resize_256/5_masked_object_cut__50_01.jpg"
+    ]
+  },
+  "downstream_tasks": {
+    "binary_classification": {
+      "authenticity": "Fake"
+    },
+    "multi_class_detection": {
+      "manipulation_granularity": "",
+      "artifact_types": []
+    },
+    "temporal_spatial_grounding": [],
+    "explainable_reasoning": {
+      "contrastive_reasoning_chain": [],
+      "global_summary": ""
+    }
+  }
+}

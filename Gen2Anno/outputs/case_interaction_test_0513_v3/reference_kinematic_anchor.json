@@ -1,0 +1,21 @@
+{
+  "expert_name": "kinematic_anchor",
+  "expected_state": "Full-body standing pose with feet shoulder-width apart, arms relaxed at sides, hands slightly curled, spine upright, head facing forward. Body proportions consistent with athletic build (height ~180cm, arm length ~75cm, leg length ~90cm). Pose limits: minimal movement, hands remain at sides, no bending of knees or elbows. Motion rhythm: static pose with no movement.",
+  "observations": [
+    {
+      "timestamp": "00:00:00",
+      "spatial_description": "Full-body, front-facing standing pose with feet shoulder-width apart, arms relaxed at sides, hands slightly curled, spine upright, head facing forward",
+      "claim": "Person maintains neutral standing pose with no movement",
+      "evidence_source": "source_video"
+    }
+  ],
+  "negative_constraints": [
+    "Hands gripping the air conditioner remote",
+    "Arms raised above shoulder level",
+    "Knees bent",
+    "Body leaning forward or backward",
+    "Hands not at sides"
+  ],
+  "confidence": 0.95,
+  "status": "completed"
+}

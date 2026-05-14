@@ -1,0 +1,15 @@
+{
+  "expert_name": "entity_intent",
+  "expected_state": "The person should naturally interact with the white air conditioner remote by gripping it with hands/fingers in a plausible manner, maintaining consistent gaze and body attention toward the object, while preserving all static visual elements from the reference images.",
+  "observations": [
+    {
+      "timestamp": "throughout generated clip",
+      "spatial_description": "The person is expected to hold the white air conditioner remote with hands/fingers making plausible physical contact, and gaze directed attentively at the object.",
+      "claim": "The person should interact with the white air conditioner remote in a physically plausible way, with hands gripping or touching the object and gaze focused on it.",
+      "evidence_source": "source_video"
+    }
+  ],
+  "negative_constraints": [],
+  "confidence": 1.0,
+  "status": "completed"
+}

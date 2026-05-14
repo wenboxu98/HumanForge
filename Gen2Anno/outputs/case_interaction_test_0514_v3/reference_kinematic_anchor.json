@@ -1,0 +1,22 @@
+{
+  "timestamp": "0:00",
+  "spatial_description": "remote absent in source image",
+  "claim": "remote to be introduced via plausible transition",
+  "evidence_source": "driving_asset",
+  "expert_name": "kinematic_anchor",
+  "status": "completed",
+  "source_preservation_state": "",
+  "generation_intent_state": "",
+  "transition_expectation": "",
+  "expected_state": "remote to be introduced via plausible transition",
+  "observations": [
+    {
+      "timestamp": "0:00",
+      "spatial_description": "remote absent in source image",
+      "claim": "remote to be introduced via plausible transition",
+      "evidence_source": "driving_asset"
+    }
+  ],
+  "negative_constraints": [],
+  "confidence": 0.0
+}

@@ -1,0 +1,29 @@
+{
+  "timestamp": "3.1s",
+  "spatial_description": "Man's hands holding a white remote control",
+  "claim": "Remote control appears abruptly without smooth transition",
+  "artifact_category": "temporal popping",
+  "severity": "medium",
+  "expert_name": "spatiotemporal_inspector",
+  "status": "completed",
+  "actual_state": "Remote control appears abruptly without smooth transition",
+  "observations": [
+    {
+      "timestamp": "3.1s",
+      "spatial_description": "Man's hands holding a white remote control",
+      "claim": "Remote control appears abruptly without smooth transition",
+      "artifact_category": "temporal popping",
+      "severity": "medium"
+    }
+  ],
+  "anomaly_candidates": [
+    {
+      "timestamp": "3.1s",
+      "spatial_description": "Man's hands holding a white remote control",
+      "claim": "Remote control appears abruptly without smooth transition",
+      "artifact_category": "temporal popping",
+      "severity": "medium"
+    }
+  ],
+  "confidence": 0.0
+}

@@ -1,0 +1,19 @@
+{
+  "timestamp": "00:00:00",
+  "spatial_description": "Background",
+  "claim": "Plain white background with no objects or variations",
+  "evidence_source": "source_video",
+  "expert_name": "semantic_context",
+  "status": "completed",
+  "expected_state": "Plain white background with no objects or variations",
+  "observations": [
+    {
+      "timestamp": "00:00:00",
+      "spatial_description": "Background",
+      "claim": "Plain white background with no objects or variations",
+      "evidence_source": "source_video"
+    }
+  ],
+  "negative_constraints": [],
+  "confidence": 0.0
+}

@@ -1,0 +1,29 @@
+{
+  "timestamp": "5.0s",
+  "spatial_description": "Left hand gripping remote",
+  "claim": "Fingers exhibit unnatural stiffness with missing articulation",
+  "artifact_category": "Joint bending",
+  "severity": "medium",
+  "expert_name": "kinematics_inspector",
+  "status": "completed",
+  "actual_state": "Fingers exhibit unnatural stiffness with missing articulation",
+  "observations": [
+    {
+      "timestamp": "5.0s",
+      "spatial_description": "Left hand gripping remote",
+      "claim": "Fingers exhibit unnatural stiffness with missing articulation",
+      "artifact_category": "Joint bending",
+      "severity": "medium"
+    }
+  ],
+  "anomaly_candidates": [
+    {
+      "timestamp": "5.0s",
+      "spatial_description": "Left hand gripping remote",
+      "claim": "Fingers exhibit unnatural stiffness with missing articulation",
+      "artifact_category": "Joint bending",
+      "severity": "medium"
+    }
+  ],
+  "confidence": 0.0
+}

@@ -1,0 +1,29 @@
+{
+  "timestamp": "3.1 seconds",
+  "spatial_description": "Right hand reaching down towards waist level, fingers gripping white remote control",
+  "claim": "Fingers exhibit unnatural deformation (missing digits, distorted shape), inconsistent with human anatomy",
+  "artifact_category": "bad hands",
+  "severity": "high",
+  "expert_name": "kinematics_inspector",
+  "status": "completed",
+  "actual_state": "Fingers exhibit unnatural deformation (missing digits, distorted shape), inconsistent with human anatomy",
+  "observations": [
+    {
+      "timestamp": "3.1 seconds",
+      "spatial_description": "Right hand reaching down towards waist level, fingers gripping white remote control",
+      "claim": "Fingers exhibit unnatural deformation (missing digits, distorted shape), inconsistent with human anatomy",
+      "artifact_category": "bad hands",
+      "severity": "high"
+    }
+  ],
+  "anomaly_candidates": [
+    {
+      "timestamp": "3.1 seconds",
+      "spatial_description": "Right hand reaching down towards waist level, fingers gripping white remote control",
+      "claim": "Fingers exhibit unnatural deformation (missing digits, distorted shape), inconsistent with human anatomy",
+      "artifact_category": "bad hands",
+      "severity": "high"
+    }
+  ],
+  "confidence": 0.0
+}

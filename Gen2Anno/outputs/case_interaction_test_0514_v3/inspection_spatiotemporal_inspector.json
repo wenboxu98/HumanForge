@@ -1,0 +1,10 @@
+{
+  "timestamp": "3.1s",
+  "description": "Remote control appears abruptly without visible hand contact in preceding frame (0.6s), suggesting temporal popping. Object identity drift may be present due to inconsistent appearance between frames.",
+  "expert_name": "spatiotemporal_inspector",
+  "status": "completed",
+  "actual_state": "",
+  "observations": [],
+  "anomaly_candidates": [],
+  "confidence": 0.0
+}

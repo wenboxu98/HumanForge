@@ -1,0 +1,26 @@
+{
+  "scenario_category": "interaction",
+  "manipulation_granularity": "person_object_interaction",
+  "what_should_change": [
+    "The person naturally interacts with the white air conditioner remote by picking it up.",
+    "Hands and fingers make plausible physical contact and grip the object appropriately.",
+    "Person's gaze and body attention shift attentively towards the object during the interaction."
+  ],
+  "what_must_remain": [
+    "Person identity, face, hairstyle, body proportions, clothing colors, clothing shape, shoes, and accessories.",
+    "Background from the person reference image remains stable and unchanged.",
+    "Object identity, category, color, and approximate geometry of the white air conditioner remote.",
+    "Absence of artifacts: no floating objects, telekinesis, dark halos, picture-in-picture effects, giant/duplicated objects, bad hands, deformed fingers, or cropped body."
+  ],
+  "reference_experts": [
+    "entity_intent",
+    "kinematic_anchor",
+    "semantic_context"
+  ],
+  "inspector_experts": [
+    "physics_inspector",
+    "kinematics_inspector",
+    "spatiotemporal_inspector"
+  ],
+  "routing_rationale": "The scenario centers on a person-object interaction requiring precise hand-object contact and gaze alignment. entity_intent verifies the expected geometry and physical contact between the hand and remote. kinematic_anchor ensures body ratios and skeletal trajectories match the reference pose. semantic_context preserves the static background. physics_inspector is critical for validating realistic contact, support, and absence of floating/penetration artifacts. kinematics_inspector checks hand/finger plausibility and joint limits during the picking motion. spatiotemporal_inspector monitors background stability and object consistency throughout the temporal clip."
+}

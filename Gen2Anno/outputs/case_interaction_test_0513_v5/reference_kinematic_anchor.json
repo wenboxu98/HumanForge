@@ -1,0 +1,22 @@
+{
+  "timestamp": "0:02",
+  "spatial_description": "Both hands grip remote with fingers wrapping around edges",
+  "claim": "Physically plausible contact with remote",
+  "evidence_source": "driving_asset",
+  "expert_name": "kinematic_anchor",
+  "status": "completed",
+  "source_preservation_state": "",
+  "generation_intent_state": "",
+  "transition_expectation": "",
+  "expected_state": "Physically plausible contact with remote",
+  "observations": [
+    {
+      "timestamp": "0:02",
+      "spatial_description": "Both hands grip remote with fingers wrapping around edges",
+      "claim": "Physically plausible contact with remote",
+      "evidence_source": "driving_asset"
+    }
+  ],
+  "negative_constraints": [],
+  "confidence": 0.0
+}

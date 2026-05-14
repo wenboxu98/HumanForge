@@ -1,0 +1,22 @@
+llm:
+  base_url: "http://127.0.0.1:8000/v1"
+  api_key: "EMPTY"
+  model: "Qwen3.6-35B-A3B-FP8"
+  temperature: 0.1
+  max_tokens: 2048
+
+mllm:
+  base_url: "http://127.0.0.1:8001/v1"
+  api_key: "EMPTY"
+  model: "Qwen3-VL-30B-A3B-Thinking-FP8"
+  temperature: 0.1
+  max_tokens: 2048
+
+runtime:
+  # dry_run only writes provenance. Configure a script to produce fake_video.mp4.
+  generation_backend: "dry_run"
+  generation_tool_config:
+    script: ""
+  enabled_reference_experts: []
+  enabled_inspector_experts: []
+

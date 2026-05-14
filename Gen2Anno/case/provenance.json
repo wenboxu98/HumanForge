@@ -1,0 +1,85 @@
+{
+  "generation_id": "image_000022__5_masked_object_cut__50_01",
+  "source_video": "/data2/xuwb/OmniWeaving/comfyui/ComfyUI/input/SHHQ/image_000022.jpg",
+  "forged_video": "/data2/xuwb/HumanForge/Gen2Anno/case/fake_video.mp4",
+  "user_forgery_prompt": "A full-body front-facing reference photo of a single person standing upright and centered in the frame. The face, hairstyle, body shape, clothing, shoes, accessories, and background are visible in the first reference image. The person from the first image is picking up the white air conditioner remote from the second image and looking at it attentively, realistic physical interaction, fingers naturally gripping or touching the white air conditioner remote where appropriate. Preserve the exact identity, face, hairstyle, body proportions, clothing colors, clothing shape, shoes, accessories, and background from the first reference image. Do not infer or alter outfit colors from the text prompt; keep the original visual details stable while generating natural interactions between the person and object.",
+  "generation_backend": "OmniWeaving reference2v diffusion",
+  "scenario_category": "interaction",
+  "original_scenario_category": "person_object_interaction",
+  "generation_prompts": [
+    {
+      "target": "person_object_interaction",
+      "prompt": "A full-body front-facing reference photo of a single person standing upright and centered in the frame. The face, hairstyle, body shape, clothing, shoes, accessories, and background are visible in the first reference image. The person from the first image is picking up the white air conditioner remote from the second image and looking at it attentively, realistic physical interaction, fingers naturally gripping or touching the white air conditioner remote where appropriate. Preserve the exact identity, face, hairstyle, body proportions, clothing colors, clothing shape, shoes, accessories, and background from the first reference image. Do not infer or alter outfit colors from the text prompt; keep the original visual details stable while generating natural interactions between the person and object.",
+      "negative_prompt": "floating object, object suspended in mid-air, telekinesis, object not touching hands, black background, dark box around object, dark halo, morphing background, changing background, moving background, giant object, oversized object, duplicated object, picture-in-picture, inset image, bad hands, deformed fingers, cropped body."
+    }
+  ],
+  "driving_assets": [
+    {
+      "asset_id": "person_reference_image",
+      "kind": "image",
+      "path": "/data2/xuwb/OmniWeaving/comfyui/ComfyUI/input/SHHQ/image_000022.jpg",
+      "description": "First reference image. Used to preserve person identity, pose scale, clothing, shoes, accessories, and background.",
+      "metadata": {
+        "character_image": "SHHQ/image_000022.jpg",
+        "subject_base": "A young man",
+        "hairstyle": "Medium-length dark brown hair, slightly wavy, falling over the forehead and shoulders",
+        "clothing": "A light blue and white patterned button-down shirt with rolled-up sleeves, maroon trousers, and a brown leather belt with a brass buckle",
+        "facial_and_body_features": "Clean-shaven, neutral facial expression, athletic build",
+        "comprehensive_description": "A young man with medium-length dark brown hair, wearing a light blue and white patterned button-down shirt with rolled-up sleeves, maroon trousers, and a brown leather belt with a brass buckle, standing with a clean-shaven face and an athletic build."
+      }
+    },
+    {
+      "asset_id": "object_reference_image",
+      "kind": "image",
+      "path": "/data2/xuwb/OmniWeaving/comfyui/ComfyUI/input/object_image_resize_256/5_masked_object_cut__50_01.jpg",
+      "description": "Second reference image. Used as the target object for person-object interaction.",
+      "metadata": {
+        "object_label": "white air conditioner remote",
+        "category": "remote control"
+      }
+    }
+  ],
+  "tool_calls": [
+    {
+      "tool": "OmniWeaving reference2v diffusion",
+      "args": {
+        "model_info": {
+          "model_name": "diffusion_pytorch_model.safetensors",
+          "model_architecture": "OmniWeaving reference2v diffusion",
+          "vae_name": "diffusion_pytorch_model.safetensors",
+          "clip_name": "text_encoder_model.safetensors",
+          "task": "reference2v"
+        },
+        "hyperparameters": {
+          "resolution": "576x1024",
+          "fps": 16,
+          "num_frames": 81,
+          "batch_size": 1,
+          "seed": 61583355259718,
+          "cfg_scale": 6,
+          "inference_steps": 30,
+          "sampler": "euler",
+          "scheduler": "simple",
+          "denoise": 1,
+          "model_shift": 7,
+          "save_format": "auto",
+          "save_codec": "h264"
+        },
+        "pairing_info": {
+          "manifest_index": 485,
+          "object_label": "white air conditioner remote",
+          "category": "remote control",
+          "action": "picking up the white air conditioner remote from the second image and looking at it attentively",
+          "person_image": "SHHQ/image_000022.jpg",
+          "object_image": "object_image_resize_256/5_masked_object_cut__50_01.jpg",
+          "output_prefix": "video/reference2v_1360/image_000022__5_masked_object_cut__50_01"
+        },
+        "generated_raw_video": "/data2/xuwb/OmniWeaving/assets/SHHQ/image_000022__5_masked_object_cut__50_01.mp4"
+      },
+      "status": "completed"
+    }
+  ],
+  "created_at": "",
+  "source_metadata_file": "/data2/xuwb/HumanForge/dataset/SHHQ/OmniWeaving/image_000022__5_masked_object_cut__50_01.json",
+  "person_description_file": "/data2/xuwb/OmniWeaving/comfyui/ComfyUI/input/SHHQ/image_000022.json"
+}

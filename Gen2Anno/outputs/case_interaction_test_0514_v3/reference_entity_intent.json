@@ -1,0 +1,22 @@
+{
+  "timestamp": "0.0s",
+  "spatial_description": "Person standing upright in source image",
+  "claim": "Remote is absent in source image",
+  "evidence_source": "source_video",
+  "expert_name": "entity_intent",
+  "status": "completed",
+  "source_preservation_state": "",
+  "generation_intent_state": "",
+  "transition_expectation": "",
+  "expected_state": "Remote is absent in source image",
+  "observations": [
+    {
+      "timestamp": "0.0s",
+      "spatial_description": "Person standing upright in source image",
+      "claim": "Remote is absent in source image",
+      "evidence_source": "source_video"
+    }
+  ],
+  "negative_constraints": [],
+  "confidence": 0.0
+}

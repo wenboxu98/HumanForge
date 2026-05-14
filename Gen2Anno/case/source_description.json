@@ -1,0 +1,78 @@
+{
+  "identity": {
+    "subject_base": "A young man",
+    "reference_image": "/data2/xuwb/OmniWeaving/comfyui/ComfyUI/input/SHHQ/image_000022.jpg",
+    "character_image": "SHHQ/image_000022.jpg",
+    "visible_traits": [
+      "Medium-length dark brown hair, slightly wavy, falling over the forehead and shoulders",
+      "Clean-shaven, neutral facial expression, athletic build"
+    ],
+    "description": "A young man with medium-length dark brown hair, wearing a light blue and white patterned button-down shirt with rolled-up sleeves, maroon trousers, and a brown leather belt with a brass buckle, standing with a clean-shaven face and an athletic build.",
+    "pose_baseline": "Full-body, front-facing reference person standing upright and centered in the source/reference image.",
+    "face_visibility": "Face is visible in the person reference image."
+  },
+  "clothing": {
+    "items": [
+      "A light blue and white patterned button-down shirt with rolled-up sleeves, maroon trousers, and a brown leather belt with a brass buckle"
+    ],
+    "colors": [],
+    "textures": [],
+    "description": "A light blue and white patterned button-down shirt with rolled-up sleeves, maroon trousers, and a brown leather belt with a brass buckle",
+    "must_remain_unchanged": true
+  },
+  "background": {
+    "source": "person_reference_image",
+    "reference_image": "/data2/xuwb/OmniWeaving/comfyui/ComfyUI/input/SHHQ/image_000022.jpg",
+    "scene_type": "Background visible in the person reference image.",
+    "static_elements": [
+      "Background from the person reference image should remain stable."
+    ],
+    "dynamic_elements": [],
+    "must_remain_unchanged": true
+  },
+  "lighting": {
+    "source": "person_reference_image",
+    "description": "Lighting should remain consistent with the person reference image unless the generated interaction physically justifies local changes.",
+    "must_remain_unchanged": true
+  },
+  "camera_motion": {
+    "description": "Generated reference-to-video clip should preserve stable person scale and framing from the reference image unless explicitly changed by the generation process.",
+    "must_remain_unchanged": true
+  },
+  "objects": [
+    {
+      "name": "white air conditioner remote",
+      "category": "remote control",
+      "reference_image": "/data2/xuwb/OmniWeaving/comfyui/ComfyUI/input/object_image_resize_256/5_masked_object_cut__50_01.jpg",
+      "location": "Expected to be physically held, gripped, touched, or otherwise interacted with by the person according to the prompt.",
+      "relationship_to_person": "picking up the white air conditioner remote from the second image and looking at it attentively",
+      "expected_geometry": "Object size and appearance should follow the object reference image and should not become oversized, duplicated, cropped, or visually detached."
+    }
+  ],
+  "temporal_events": [
+    {
+      "timestamp": "throughout generated clip",
+      "description": "The person is expected to perform this interaction: picking up the white air conditioner remote from the second image and looking at it attentively."
+    }
+  ],
+  "expected_state_constraints": {
+    "what_should_change": [
+      "The person should naturally interact with the white air conditioner remote.",
+      "Hands/fingers should make plausible physical contact where the object is gripped or touched.",
+      "The person gaze and body attention should be consistent with the interaction prompt."
+    ],
+    "what_must_remain_unchanged": [
+      "Person identity, face, hairstyle, body proportions, clothing colors, clothing shape, shoes, accessories, and background from the person reference image.",
+      "Object identity, category, color, and approximate geometry of the white air conditioner remote from the object reference image.",
+      "No floating object, telekinesis-like motion, dark halo, picture-in-picture artifact, giant object, duplicated object, bad hands, deformed fingers, or cropped body."
+    ]
+  },
+  "raw_reference_description": {
+    "character_image": "SHHQ/image_000022.jpg",
+    "subject_base": "A young man",
+    "hairstyle": "Medium-length dark brown hair, slightly wavy, falling over the forehead and shoulders",
+    "clothing": "A light blue and white patterned button-down shirt with rolled-up sleeves, maroon trousers, and a brown leather belt with a brass buckle",
+    "facial_and_body_features": "Clean-shaven, neutral facial expression, athletic build",
+    "comprehensive_description": "A young man with medium-length dark brown hair, wearing a light blue and white patterned button-down shirt with rolled-up sleeves, maroon trousers, and a brown leather belt with a brass buckle, standing with a clean-shaven face and an athletic build."
+  }
+}

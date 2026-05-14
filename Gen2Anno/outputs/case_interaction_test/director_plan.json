@@ -1,0 +1,25 @@
+{
+  "scenario_category": "interaction",
+  "manipulation_granularity": "person_object_interaction",
+  "what_should_change": [
+    "The person should naturally interact with the white air conditioner remote.",
+    "Hands/fingers should make plausible physical contact where the object is gripped or touched.",
+    "The person gaze and body attention should be consistent with the interaction prompt."
+  ],
+  "what_must_remain": [
+    "Person identity, face, hairstyle, body proportions, clothing colors, clothing shape, shoes, accessories, and background from the person reference image.",
+    "Object identity, category, color, and approximate geometry of the white air conditioner remote from the object reference image.",
+    "No floating object, telekinesis-like motion, dark halo, picture-in-picture artifact, giant object, oversized object, duplicated object, bad hands, deformed fingers, or cropped body."
+  ],
+  "reference_experts": [
+    "entity_intent",
+    "kinematic_anchor",
+    "semantic_context"
+  ],
+  "inspector_experts": [
+    "physics_inspector",
+    "kinematics_inspector",
+    "spatiotemporal_inspector"
+  ],
+  "routing_rationale": "The scenario is interaction-driven, requiring verification of physical contact, object grounding, and consistent gaze/body attention while preserving all static visual elements from the reference images. Reference experts ensure identity and geometry fidelity; inspectors validate physical plausibility and temporal consistency."
+}

@@ -1,0 +1,15 @@
+{
+  "expert_name": "semantic_context",
+  "expected_state": "",
+  "observations": [
+    {
+      "timestamp": "",
+      "spatial_description": "",
+      "claim": "",
+      "evidence_source": "source_video|driving_asset"
+    }
+  ],
+  "negative_constraints": [],
+  "confidence": 0.0,
+  "status": "completed"
+}

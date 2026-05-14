@@ -1,0 +1,19 @@
+{
+  "timestamp": "00:00:00",
+  "spatial_description": "Full-body standing pose, centered in frame",
+  "claim": "Background is plain white with no shadows or additional elements",
+  "evidence_source": "source_video",
+  "expert_name": "semantic_context",
+  "status": "completed",
+  "expected_state": "Background is plain white with no shadows or additional elements",
+  "observations": [
+    {
+      "timestamp": "00:00:00",
+      "spatial_description": "Full-body standing pose, centered in frame",
+      "claim": "Background is plain white with no shadows or additional elements",
+      "evidence_source": "source_video"
+    }
+  ],
+  "negative_constraints": [],
+  "confidence": 0.0
+}
