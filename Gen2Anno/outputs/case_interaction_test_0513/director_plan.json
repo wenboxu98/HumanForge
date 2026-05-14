@@ -1,0 +1,15 @@
+{
+  "scenario_category": "interaction",
+  "manipulation_granularity": "",
+  "what_should_change": [],
+  "what_must_remain": [],
+  "reference_experts": [
+    "entity_intent",
+    "semantic_context"
+  ],
+  "inspector_experts": [
+    "physics_inspector",
+    "spatiotemporal_inspector"
+  ],
+  "routing_rationale": ""
+}

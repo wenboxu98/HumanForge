@@ -1,0 +1,22 @@
+{
+  "timestamp": "0.0",
+  "spatial_description": "Person reference image shows no air conditioner remote",
+  "claim": "The white air conditioner remote is absent in the source image",
+  "evidence_source": "source_video",
+  "expert_name": "semantic_context",
+  "status": "completed",
+  "source_preservation_state": "",
+  "generation_intent_state": "",
+  "transition_expectation": "",
+  "expected_state": "The white air conditioner remote is absent in the source image",
+  "observations": [
+    {
+      "timestamp": "0.0",
+      "spatial_description": "Person reference image shows no air conditioner remote",
+      "claim": "The white air conditioner remote is absent in the source image",
+      "evidence_source": "source_video"
+    }
+  ],
+  "negative_constraints": [],
+  "confidence": 0.0
+}

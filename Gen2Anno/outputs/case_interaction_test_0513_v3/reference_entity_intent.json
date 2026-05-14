@@ -1,0 +1,19 @@
+{
+  "expert_name": "entity_intent",
+  "expected_state": "Person standing upright with hands at sides, no physical contact with the white air conditioner remote; remote is not present in the scene",
+  "observations": [
+    {
+      "timestamp": "00:00:00",
+      "spatial_description": "Full-body front-facing view of person standing upright, hands resting at sides, no object contact",
+      "claim": "No hand-object contact observed",
+      "evidence_source": "source_video"
+    }
+  ],
+  "negative_constraints": [
+    "Person holding remote",
+    "Remote in contact with hands",
+    "Remote present in scene"
+  ],
+  "confidence": 1.0,
+  "status": "completed"
+}

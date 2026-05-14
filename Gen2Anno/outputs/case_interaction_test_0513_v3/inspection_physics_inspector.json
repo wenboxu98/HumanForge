@@ -1,0 +1,26 @@
+{
+  "expert_name": "physics_inspector",
+  "actual_state": "Person holding remote with inconsistent contact and shadow artifacts",
+  "observations": [
+    {
+      "timestamp": "5.0 seconds",
+      "spatial_description": "Person's hands holding the white air conditioner remote",
+      "claim": "Remote is not in physical contact with hands, indicating broken contact",
+      "artifact_category": "broken contact",
+      "severity": "high"
+    },
+    {
+      "timestamp": "5.0 seconds",
+      "spatial_description": "White air conditioner remote",
+      "claim": "No shadow cast on shirt or hands despite consistent lighting direction",
+      "artifact_category": "implausible shadows",
+      "severity": "high"
+    }
+  ],
+  "anomaly_candidates": [
+    "broken contact between hands and remote at 5.0s",
+    "implausible shadows on remote at 5.0s"
+  ],
+  "confidence": 0.95,
+  "status": "completed"
+}

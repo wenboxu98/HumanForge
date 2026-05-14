@@ -1,0 +1,22 @@
+{
+  "timestamp": "0",
+  "spatial_description": "White air conditioner remote visible in driving asset",
+  "claim": "Target object for introduction",
+  "evidence_source": "driving_asset",
+  "expert_name": "kinematic_anchor",
+  "status": "completed",
+  "source_preservation_state": "",
+  "generation_intent_state": "",
+  "transition_expectation": "",
+  "expected_state": "Target object for introduction",
+  "observations": [
+    {
+      "timestamp": "0",
+      "spatial_description": "White air conditioner remote visible in driving asset",
+      "claim": "Target object for introduction",
+      "evidence_source": "driving_asset"
+    }
+  ],
+  "negative_constraints": [],
+  "confidence": 0.0
+}

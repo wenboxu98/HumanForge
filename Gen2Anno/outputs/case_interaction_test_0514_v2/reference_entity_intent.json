@@ -1,0 +1,22 @@
+{
+  "timestamp": "0.0",
+  "spatial_description": "White air conditioner remote in driving asset",
+  "claim": "Target object present in driving asset but absent in source image",
+  "evidence_source": "driving_asset",
+  "expert_name": "entity_intent",
+  "status": "completed",
+  "source_preservation_state": "",
+  "generation_intent_state": "",
+  "transition_expectation": "",
+  "expected_state": "Target object present in driving asset but absent in source image",
+  "observations": [
+    {
+      "timestamp": "0.0",
+      "spatial_description": "White air conditioner remote in driving asset",
+      "claim": "Target object present in driving asset but absent in source image",
+      "evidence_source": "driving_asset"
+    }
+  ],
+  "negative_constraints": [],
+  "confidence": 0.0
+}

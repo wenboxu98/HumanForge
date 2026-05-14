@@ -1,0 +1,22 @@
+{
+  "timestamp": "driving_asset",
+  "spatial_description": "White air conditioner remote with visible buttons and screen",
+  "claim": "Target object geometry and color match reference image for interaction",
+  "evidence_source": "driving_asset",
+  "expert_name": "semantic_context",
+  "status": "completed",
+  "source_preservation_state": "",
+  "generation_intent_state": "",
+  "transition_expectation": "",
+  "expected_state": "Target object geometry and color match reference image for interaction",
+  "observations": [
+    {
+      "timestamp": "driving_asset",
+      "spatial_description": "White air conditioner remote with visible buttons and screen",
+      "claim": "Target object geometry and color match reference image for interaction",
+      "evidence_source": "driving_asset"
+    }
+  ],
+  "negative_constraints": [],
+  "confidence": 0.0
+}

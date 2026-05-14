@@ -1,0 +1,26 @@
+{
+  "video_id": "fake_video",
+  "scenario_category": "interaction",
+  "metadata": {
+    "source_video": "/data2/xuwb/OmniWeaving/comfyui/ComfyUI/input/SHHQ/image_000022.jpg",
+    "forged_video": "/data2/xuwb/HumanForge/Gen2Anno/case/fake_video.mp4",
+    "driving_files": [
+      "/data2/xuwb/OmniWeaving/comfyui/ComfyUI/input/SHHQ/image_000022.jpg",
+      "/data2/xuwb/OmniWeaving/comfyui/ComfyUI/input/object_image_resize_256/5_masked_object_cut__50_01.jpg"
+    ]
+  },
+  "downstream_tasks": {
+    "binary_classification": {
+      "authenticity": "Fake"
+    },
+    "multi_class_detection": {
+      "manipulation_granularity": "person_object_interaction",
+      "artifact_types": []
+    },
+    "temporal_spatial_grounding": [],
+    "explainable_reasoning": {
+      "contrastive_reasoning_chain": [],
+      "global_summary": "No artifacts detected. Agent 5’s actual state is empty, indicating no anomalies were found during inspection. All expected states from Agent 4 are satisfied as per the generation prompt and negative constraints. No violations or discrepancies were identified."
+    }
+  }
+}

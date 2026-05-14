@@ -1,0 +1,26 @@
+{
+  "scenario_category": "interaction",
+  "manipulation_granularity": "person_object_interaction",
+  "what_should_change": [
+    "The person naturally interacts with the white air conditioner remote.",
+    "Hands and fingers make plausible physical contact where the object is gripped or touched.",
+    "Person's gaze and body attention shift to look at the remote attentively."
+  ],
+  "what_must_remain": [
+    "Person identity, face, hairstyle, body proportions, clothing colors, shape, shoes, and accessories.",
+    "Background, lighting, and camera framing from the reference image.",
+    "Object identity, category, color, and approximate geometry of the white air conditioner remote.",
+    "Absence of floating objects, telekinesis, dark halos, duplicated objects, bad hands, or deformed fingers."
+  ],
+  "reference_experts": [
+    "entity_intent",
+    "kinematic_anchor",
+    "semantic_context"
+  ],
+  "inspector_experts": [
+    "physics_inspector",
+    "kinematics_inspector",
+    "spatiotemporal_inspector"
+  ],
+  "routing_rationale": "The scenario centers on a realistic person-object interaction, requiring entity_intent to validate contact geometry and grip, kinematic_anchor to maintain stable body proportions and pose, and semantic_context to preserve the static background and lighting. Inspection focuses on physics_inspector to detect floating or penetration artifacts, kinematics_inspector to catch hand/finger deformations and impossible limb motion, and spatiotemporal_inspector to ensure background stability and consistent object appearance throughout the clip."
+}

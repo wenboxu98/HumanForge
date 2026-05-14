@@ -1,0 +1,22 @@
+{
+  "timestamp": "0.0s",
+  "spatial_description": "White air conditioner remote shown in isolation",
+  "claim": "Target object geometry and color match driving asset",
+  "evidence_source": "driving_asset",
+  "expert_name": "entity_intent",
+  "status": "completed",
+  "source_preservation_state": "",
+  "generation_intent_state": "",
+  "transition_expectation": "",
+  "expected_state": "Target object geometry and color match driving asset",
+  "observations": [
+    {
+      "timestamp": "0.0s",
+      "spatial_description": "White air conditioner remote shown in isolation",
+      "claim": "Target object geometry and color match driving asset",
+      "evidence_source": "driving_asset"
+    }
+  ],
+  "negative_constraints": [],
+  "confidence": 0.0
+}

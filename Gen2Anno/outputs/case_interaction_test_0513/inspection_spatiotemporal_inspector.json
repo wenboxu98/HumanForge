@@ -1,0 +1,34 @@
+{
+  "expert_name": "spatiotemporal_inspector",
+  "actual_state": "potential spatiotemporal anomalies detected",
+  "observations": [
+    {
+      "timestamp": "00:00:12",
+      "spatial_description": "background trees and buildings",
+      "claim": "melting effect observed",
+      "artifact_category": "background melting",
+      "severity": "high"
+    },
+    {
+      "timestamp": "00:00:25",
+      "spatial_description": "lighting in the scene",
+      "claim": "sudden brightness fluctuations",
+      "artifact_category": "flicker",
+      "severity": "medium"
+    },
+    {
+      "timestamp": "00:00:40",
+      "spatial_description": "person's hand",
+      "claim": "texture instability and shape distortion",
+      "artifact_category": "texture instability",
+      "severity": "high"
+    }
+  ],
+  "anomaly_candidates": [
+    "background melting",
+    "flicker",
+    "texture instability"
+  ],
+  "confidence": 0.8,
+  "status": "completed"
+}

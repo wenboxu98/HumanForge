@@ -1,0 +1,13 @@
+{
+  "timestamp": "",
+  "spatial_description": "",
+  "claim": "",
+  "artifact_category": "",
+  "severity": "low|medium|high",
+  "expert_name": "physics_inspector",
+  "status": "completed",
+  "actual_state": "",
+  "observations": [],
+  "anomaly_candidates": [],
+  "confidence": 0.0
+}

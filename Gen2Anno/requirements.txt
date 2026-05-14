@@ -1,0 +1,11 @@
+langgraph>=0.2.60
+langchain>=0.3.13
+langchain-openai>=0.2.14
+openai>=1.58.1
+PyYAML>=6.0.2
+streamlit>=1.41.0
+pandas>=2.2.3
+opencv-python-headless>=4.10.0.84
+librosa>=0.10.2.post1
+soundfile>=0.12.1
+

@@ -1,0 +1,29 @@
+{
+  "timestamp": "3.1 seconds",
+  "spatial_description": "Person holding a remote in front of torso",
+  "claim": "Implausible shadow of hands holding remote",
+  "artifact_category": "shadow",
+  "severity": "low",
+  "expert_name": "physics_inspector",
+  "status": "completed",
+  "actual_state": "Implausible shadow of hands holding remote",
+  "observations": [
+    {
+      "timestamp": "3.1 seconds",
+      "spatial_description": "Person holding a remote in front of torso",
+      "claim": "Implausible shadow of hands holding remote",
+      "artifact_category": "shadow",
+      "severity": "low"
+    }
+  ],
+  "anomaly_candidates": [
+    {
+      "timestamp": "3.1 seconds",
+      "spatial_description": "Person holding a remote in front of torso",
+      "claim": "Implausible shadow of hands holding remote",
+      "artifact_category": "shadow",
+      "severity": "low"
+    }
+  ],
+  "confidence": 0.0
+}

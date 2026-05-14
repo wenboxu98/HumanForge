@@ -1,0 +1,54 @@
+{
+  "round": 1,
+  "requests": [
+    {
+      "target_agent": "reference",
+      "expert_name": "entity_intent",
+      "reason": "insufficient_expected_state_detail",
+      "question": "Clarify which facts are source-preservation constraints, which are intended generation changes, and which transition constraints should be used to verify Agent 5 claims.",
+      "priority": "high"
+    },
+    {
+      "target_agent": "inspector",
+      "expert_name": "physics_inspector",
+      "reason": "insufficient_actual_state_detail",
+      "question": "Add timestamped, spatially grounded observations for any anomaly candidate, or state why no anomaly candidate is reliable for this branch.",
+      "priority": "medium"
+    },
+    {
+      "target_agent": "inspector",
+      "expert_name": "kinematics_inspector",
+      "reason": "insufficient_actual_state_detail",
+      "question": "Add timestamped, spatially grounded observations for any anomaly candidate, or state why no anomaly candidate is reliable for this branch.",
+      "priority": "medium"
+    },
+    {
+      "target_agent": "inspector",
+      "expert_name": "spatiotemporal_inspector",
+      "reason": "insufficient_actual_state_detail",
+      "question": "Add timestamped, spatially grounded observations for any anomaly candidate, or state why no anomaly candidate is reliable for this branch.",
+      "priority": "medium"
+    },
+    {
+      "target_agent": "reference",
+      "expert_name": "entity_intent",
+      "reason": "missing_interaction_intent_or_transition",
+      "question": "For the person-object interaction, separate the source object's initial presence or absence from the intended target interaction and the expected physical transition.",
+      "priority": "high"
+    },
+    {
+      "target_agent": "inspector",
+      "expert_name": "physics_inspector",
+      "reason": "interaction_anomaly_evidence_missing",
+      "question": "Re-check whether the target object introduction, hand contact, support, scale, or temporal continuity shows a reliable artifact. Return evidence if present; otherwise state no reliable anomaly candidate.",
+      "priority": "medium"
+    },
+    {
+      "target_agent": "inspector",
+      "expert_name": "spatiotemporal_inspector",
+      "reason": "interaction_anomaly_evidence_missing",
+      "question": "Re-check whether the target object introduction, hand contact, support, scale, or temporal continuity shows a reliable artifact. Return evidence if present; otherwise state no reliable anomaly candidate.",
+      "priority": "medium"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "expert_name": "kinematic_anchor",
+  "expected_state": "The person should maintain a full-body, upright, front-facing pose consistent with the reference image while naturally interacting with the white air conditioner remote. Hands should make plausible physical contact with the remote, and gaze should be directed attentively toward the object. All clothing, hairstyle, facial features, background, and object geometry must remain unchanged from the reference assets.",
+  "observations": [
+    {
+      "timestamp": "throughout generated clip",
+      "spatial_description": "Person remains centered, full-body, upright, front-facing, with medium-length dark brown hair falling over forehead and shoulders, wearing light blue and white patterned shirt, maroon trousers, and brown leather belt with brass buckle.",
+      "claim": "Person identity, body proportions, clothing, and background are preserved as per reference image.",
+      "evidence_source": "source_video"
+    },
+    {
+      "timestamp": "throughout generated clip",
+      "spatial_description": "Person’s hands make natural, plausible contact with the white air conditioner remote, gripping or touching it in a physically consistent manner.",
+      "claim": "Hands/fingers make plausible physical contact with the object.",
+      "evidence_source": "driving_asset"
+    },
+    {
+      "timestamp": "throughout generated clip",
+      "spatial_description": "Person’s gaze is directed attentively toward the white air conditioner remote, with head and body orientation consistent with the interaction prompt.",
+      "claim": "Gaze and body attention are consistent with the interaction prompt.",
+      "evidence_source": "driving_asset"
+    }
+  ],
+  "negative_constraints": [
+    "No floating object or telekinesis-like motion",
+    "No dark halo or picture-in-picture artifact",
+    "No oversized, duplicated, or cropped object",
+    "No bad hands or deformed fingers",
+    "No change to person’s identity, clothing, hairstyle, or background",
+    "No change to object identity, color, or geometry"
+  ],
+  "confidence": 1.0,
+  "status": "completed"
+}

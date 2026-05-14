@@ -1,0 +1,22 @@
+{
+  "timestamp": "source_reference_image",
+  "spatial_description": "Full-body view of a person standing upright against a plain white background",
+  "claim": "The person is present without the air conditioner remote; background, lighting, and pose are stable",
+  "evidence_source": "source_video",
+  "expert_name": "semantic_context",
+  "status": "completed",
+  "source_preservation_state": "",
+  "generation_intent_state": "",
+  "transition_expectation": "",
+  "expected_state": "The person is present without the air conditioner remote; background, lighting, and pose are stable",
+  "observations": [
+    {
+      "timestamp": "source_reference_image",
+      "spatial_description": "Full-body view of a person standing upright against a plain white background",
+      "claim": "The person is present without the air conditioner remote; background, lighting, and pose are stable",
+      "evidence_source": "source_video"
+    }
+  ],
+  "negative_constraints": [],
+  "confidence": 0.0
+}

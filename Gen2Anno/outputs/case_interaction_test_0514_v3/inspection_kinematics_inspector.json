@@ -1,0 +1,11 @@
+{
+  "timestamp": "5.0s",
+  "description": "Both hands holding remote. Fingers on right hand show deformation (missing digits).",
+  "anomaly_candidate": true,
+  "expert_name": "kinematics_inspector",
+  "status": "completed",
+  "actual_state": "",
+  "observations": [],
+  "anomaly_candidates": [],
+  "confidence": 0.0
+}

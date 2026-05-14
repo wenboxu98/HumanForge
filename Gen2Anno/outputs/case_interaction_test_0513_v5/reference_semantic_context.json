@@ -1,0 +1,22 @@
+{
+  "timestamp": "00:00:00",
+  "spatial_description": "Full-body front-facing view of a person standing upright against a plain white background",
+  "claim": "Person identity, clothing, pose, and background match the source reference image",
+  "evidence_source": "source_video",
+  "expert_name": "semantic_context",
+  "status": "completed",
+  "source_preservation_state": "",
+  "generation_intent_state": "",
+  "transition_expectation": "",
+  "expected_state": "Person identity, clothing, pose, and background match the source reference image",
+  "observations": [
+    {
+      "timestamp": "00:00:00",
+      "spatial_description": "Full-body front-facing view of a person standing upright against a plain white background",
+      "claim": "Person identity, clothing, pose, and background match the source reference image",
+      "evidence_source": "source_video"
+    }
+  ],
+  "negative_constraints": [],
+  "confidence": 0.0
+}

@@ -1,0 +1,19 @@
+{
+  "timestamp": "00:00:00",
+  "spatial_description": "The person's right hand is gripping the white air conditioner remote, with the object positioned at the center of the frame.",
+  "claim": "The person should be holding the remote with a firm grip, fingers wrapped around the sides.",
+  "evidence_source": "driving_asset",
+  "expert_name": "entity_intent",
+  "status": "completed",
+  "expected_state": "The person should be holding the remote with a firm grip, fingers wrapped around the sides.",
+  "observations": [
+    {
+      "timestamp": "00:00:00",
+      "spatial_description": "The person's right hand is gripping the white air conditioner remote, with the object positioned at the center of the frame.",
+      "claim": "The person should be holding the remote with a firm grip, fingers wrapped around the sides.",
+      "evidence_source": "driving_asset"
+    }
+  ],
+  "negative_constraints": [],
+  "confidence": 0.0
+}

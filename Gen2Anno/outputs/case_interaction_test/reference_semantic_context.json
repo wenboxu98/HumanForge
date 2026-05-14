@@ -1,0 +1,21 @@
+{
+  "expert_name": "semantic_context",
+  "expected_state": "The person remains visually identical to the reference image, standing upright and centered, with unchanged clothing, hairstyle, facial features, and background. The white air conditioner remote is physically held or interacted with in a plausible manner, with hands making natural contact and the person’s gaze directed attentively toward the object. Lighting, camera framing, and static background elements remain consistent with the source image throughout the clip.",
+  "observations": [
+    {
+      "timestamp": "throughout generated clip",
+      "spatial_description": "Person maintains full-body, front-facing pose centered in frame, with unchanged clothing, hairstyle, and background from reference image.",
+      "claim": "Person identity, clothing, and background remain unchanged as required.",
+      "evidence_source": "source_video"
+    },
+    {
+      "timestamp": "throughout generated clip",
+      "spatial_description": "White air conditioner remote is physically held or touched by the person with plausible hand contact and consistent gaze attention.",
+      "claim": "Person interacts naturally with the remote as prompted.",
+      "evidence_source": "driving_asset"
+    }
+  ],
+  "negative_constraints": [],
+  "confidence": 1.0,
+  "status": "completed"
+}

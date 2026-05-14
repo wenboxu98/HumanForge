@@ -1,0 +1,25 @@
+{
+  "scenario_category": "interaction",
+  "manipulation_granularity": "person_object_interaction",
+  "what_should_change": [
+    "The person should naturally interact with the white air conditioner remote.",
+    "Hands/fingers should make plausible physical contact where the object is gripped or touched.",
+    "The person gaze and body attention should be consistent with the interaction prompt."
+  ],
+  "what_must_remain": [
+    "Person identity, face, hairstyle, body proportions, clothing colors, clothing shape, shoes, accessories, and background from the person reference image.",
+    "Object identity, category, color, and approximate geometry of the white air conditioner remote from the object reference image.",
+    "No floating object, telekinesis-like motion, dark halo, picture-in-picture artifact, giant object, duplicated object, bad hands, deformed fingers, or cropped body."
+  ],
+  "reference_experts": [
+    "entity_intent",
+    "kinematic_anchor",
+    "semantic_context"
+  ],
+  "inspector_experts": [
+    "physics_inspector",
+    "kinematics_inspector",
+    "spatiotemporal_inspector"
+  ],
+  "routing_rationale": "The scenario centers on a person-object interaction where the subject picks up and examines a remote control. This necessitates entity_intent to verify correct object geometry and physical contact points, kinematic_anchor to ensure body proportions and skeletal trajectories remain natural during the reach and grasp, and semantic_context to lock the static background. For inspection, physics_inspector is essential to detect floating objects or penetration errors, kinematics_inspector to catch hand/finger deformations and impossible joint motions, and spatiotemporal_inspector to guarantee background stability and prevent object popping or temporal flickering throughout the clip."
+}
